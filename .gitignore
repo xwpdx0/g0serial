@@ -1,0 +1,12 @@
+# Binarios generados (se publican como release, no en el repo)
+/g0serial
+/g0serial-linux-amd64
+
+# Cosas de Go / editores
+*.test
+*.out
+.DS_Store
+.idea/
+.vscode/
+
+/payload.txt
